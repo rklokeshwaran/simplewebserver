@@ -67,7 +67,10 @@ httpd.serve_forever()'''
 
 ## OUTPUT:
 ![Alt text](Screenshot 2026-12-08 101744.png)
+<img width="1532" height="726" alt="image" src="https://github.com/user-attachments/assets/d4986801-dfe7-4dfe-bf02-87fd683b6702" />
 
 ![Webserver output](Screenshot 2026-12-08 101808.png)
+<img width="1532" height="726" alt="image" src="https://github.com/user-attachments/assets/15e86b34-1664-424e-ba6c-ec83a2c61fe2" />
+
 ## RESULT:
 The program for implementing simple webserver is executed successfully.
