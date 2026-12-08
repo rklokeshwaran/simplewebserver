@@ -36,10 +36,38 @@ Start the server script and check for errors.
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 ## PROGRAM:
-
+'''from http.server import BaseHTTPRequestHandler, HTTPServer
+content="""
+<!DOCTYPE html>
+<html>
+<head>
+<title>My web sever</title>
+</head>
+<body>
+<h1>TOP CYBER ATTACKS AROUND THE WORLD</h1>
+<ol>
+<li>Broken Access Control</li>
+<li>SQL Injection</li>
+<li>XSS</li>
+<li>Denial of service</li>
+<li>Phishing</li>
+<li>ARP spoofing</li>
+</ol>
+</body>
+</html>"""
+class Myhandler(BaseHTTPRequestHandler):
+    def do_GET(self):
+        self.send_response(200)
+        self.send_header("content-type","text/html")
+        self.end_headers()
+        self.wfile.write(content.encode())
+sa=("",8000)
+httpd=HTTPServer(sa,Myhandler)
+httpd.serve_forever()'''
 
 ## OUTPUT:
+![Alt text](Screenshot 2026-12-08 101744.png)
 
-
+![Webserver output](Screenshot 2026-12-08 101808.png)
 ## RESULT:
 The program for implementing simple webserver is executed successfully.
